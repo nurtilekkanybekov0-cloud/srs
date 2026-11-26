@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KitapStore - Онлайн китеп дүкөнү</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">📚 KitapStore</div>
+
+    <nav>
+        <a href="#home">Башкы бет</a>
+        <a href="#books">Китептер</a>
+        <a href="#about">Биз жөнүндө</a>
+    </nav>
+
+    <div class="header-buttons">
+        <button onclick="openCart()">🛒 Себет <span id="cart-count">0</span></button>
+        <button onclick="openRegister()">Кирүү</button>
+    </div>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-text">
+        <span class="tag">📖 Билим — келечектин ачкычы</span>
+        <h1>Китеп оку,<br><span>дүйнөңдү өзгөрт!</span></h1>
+        <p>Сүйүктүү китептериңди биздин онлайн дүкөндөн тап.</p>
+        <a href="#books" class="main-btn">Китептерди көрүү →</a>
+    </div>
+    <div class="hero-image">📚</div>
+</section>
+
+<section class="features">
+    <div>🚚 <b>Тез жеткирүү</b><small>Ыңгайлуу заказ</small></div>
+    <div>💳 <b>Жеңил төлөм</b><small>Оңой сатып алуу</small></div>
+    <div>⭐ <b>Сапаттуу китептер</b><small>Мыкты тандоо</small></div>
+</section>
+
+<section class="catalog" id="books">
+    <h2>📚 Биздин китептер</h2>
+    <p>Өзүңө жаккан китепти танда!</p>
+
+    <input type="text" id="search" placeholder="🔍 Китеп издөө..." oninput="renderBooks()">
+
+    <div class="categories">
+        <button onclick="filterBooks('Баары')">Баары</button>
+        <button onclick="filterBooks('Роман')">Роман</button>
+        <button onclick="filterBooks('Билим')">Билим</button>
+        <button onclick="filterBooks('Психология')">Психология</button>
+    </div>
+
+    <div class="book-list" id="book-list"></div>
+</section>
+
+<section class="about" id="about">
+    <h2>Биз жөнүндө</h2>
+    <p>KitapStore — китеп сүйүүчүлөр үчүн онлайн китеп дүкөнү.
+       Биз сизге кызыктуу жана пайдалуу китептерди сунуштайбыз.</p>
+</section>
+
+<footer>
+    <h2>📚 KitapStore</h2>
+    <p>© 2026 Бардык укуктар корголгон.</p>
+    <p>Китеп окуу — ийгиликтин башаты!</p>
+</footer>
+
+<!-- Себет -->
+<div class="modal" id="cart-modal">
+    <div class="modal-content">
+        <button class="close" onclick="closeCart()">✕</button>
+        <h2>🛒 Менин себетим</h2>
+        <div id="cart-items"></div>
+        <h3>Жалпы: <span id="total">0</span> сом</h3>
+        <button class="main-btn" onclick="checkout()">Заказ берүү</button>
+    </div>
+</div>
+
+<!-- Катталуу -->
+<div class="modal" id="register-modal">
+    <div class="modal-content">
+        <button class="close" onclick="closeRegister()">✕</button>
+        <h2>👤 Катталуу</h2>
+        <form onsubmit="register(event)">
+            <input type="text" id="username" placeholder="Атыңыз" required>
+            <input type="email" id="email" placeholder="Email дарегиңиз" required>
+            <input type="password" id="password" placeholder="Сыр сөз" required minlength="4">
+            <button class="main-btn" type="submit">Катталуу</button>
+        </form>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

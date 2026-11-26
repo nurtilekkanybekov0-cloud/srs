@@ -1,0 +1,378 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f7f8ff;
+    color: #25254b;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: white;
+    box-shadow: 0 3px 15px #00000010;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #6545dc;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #7554ed;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    transition: .3s;
+}
+
+.header-buttons button {
+    padding: 11px 17px;
+    background: #eeeaff;
+    color: #6545dc;
+    border-radius: 10px;
+    margin-left: 5px;
+    font-weight: bold;
+}
+
+.header-buttons button:hover {
+    background: #6545dc;
+    color: white;
+}
+
+.hero {
+    min-height: 440px;
+    background: linear-gradient(120deg, #6948e8, #a18aff);
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 60px 8%;
+    overflow: hidden;
+}
+
+.tag {
+    background: #ffffff30;
+    padding: 10px 15px;
+    border-radius: 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin: 25px 0;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: #ffe18a;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.main-btn {
+    display: inline-block;
+    padding: 14px 25px;
+    border-radius: 10px;
+    background: #ffcf62;
+    color: #292044;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.main-btn:hover {
+    transform: translateY(-4px);
+    background: #ffbd36;
+}
+
+.hero-image {
+    font-size: 180px;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0) rotate(-5deg); }
+    50% { transform: translateY(-20px) rotate(5deg); }
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 30px 10px;
+    background: white;
+    flex-wrap: wrap;
+}
+
+.features div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 18px;
+}
+
+.features small {
+    color: gray;
+}
+
+.catalog {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.catalog h2, .about h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.catalog > p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+#search {
+    width: 70%;
+    max-width: 550px;
+    padding: 15px;
+    border: 2px solid #e1dafa;
+    border-radius: 12px;
+    outline: none;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+#search:focus {
+    border-color: #7554ed;
+}
+
+.categories {
+    margin-bottom: 30px;
+}
+
+.categories button {
+    padding: 10px 20px;
+    margin: 5px;
+    background: #eae5ff;
+    color: #6545dc;
+    border-radius: 20px;
+}
+
+.categories button:hover {
+    background: #6545dc;
+    color: white;
+}
+
+.book-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.book {
+    background: white;
+    padding: 20px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px #0000000c;
+    transition: .3s;
+    animation: appear .5s ease;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.book:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px #6545dc25;
+}
+
+.book-cover {
+    height: 150px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #e3dcff, #c3b1ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.book h3 {
+    margin: 10px 0;
+}
+
+.book p {
+    color: #777;
+    margin: 8px 0;
+}
+
+.price {
+    color: #6545dc !important;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.book button {
+    padding: 11px 15px;
+    border-radius: 9px;
+    background: #6545dc;
+    color: white;
+    margin: 5px;
+}
+
+.book button:hover {
+    background: #4525b4;
+}
+
+.book .like {
+    background: #ffe8ed;
+    color: #e84b75;
+}
+
+.about {
+    text-align: center;
+    padding: 60px 10%;
+    background: #eeeaff;
+}
+
+.about p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+footer {
+    text-align: center;
+    padding: 35px;
+    background: #29234c;
+    color: white;
+    line-height: 2;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 20;
+    inset: 0;
+    background: #0009;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.modal-content {
+    background: white;
+    padding: 30px;
+    width: 100%;
+    max-width: 430px;
+    border-radius: 18px;
+    max-height: 85vh;
+    overflow-y: auto;
+    animation: appear .3s;
+}
+
+.modal-content h2 {
+    margin-bottom: 20px;
+}
+
+.close {
+    float: right;
+    background: #eee;
+    border-radius: 50%;
+    padding: 8px 12px;
+}
+
+.modal-content input {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    margin: 12px 0;
+}
+
+.modal-content .main-btn {
+    border: none;
+    width: 100%;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-item button {
+    padding: 7px 10px;
+    border-radius: 7px;
+    background: #eeeaff;
+}
+
+@media(max-width: 750px) {
+    header {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero {
+        text-align: center;
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-image {
+        font-size: 110px;
+        margin-top: 30px;
+    }
+
+    .features {
+        gap: 25px;
+    }
+
+    #search {
+        width: 100%;
+    }
+}
